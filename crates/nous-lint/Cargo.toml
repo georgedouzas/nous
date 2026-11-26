@@ -1,0 +1,14 @@
+[package]
+name = "nous-lint"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Determinism linter. v1 rejects the five uncontainable Python patterns per openspec/changes/implement-python-compat-hooks/specs/python-compat/spec.md."
+
+[dependencies]
+nous-parser = { path = "../nous-parser" }
+anyhow = { workspace = true }
+thiserror = { workspace = true }

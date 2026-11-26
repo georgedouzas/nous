@@ -1,0 +1,13 @@
+[package]
+name = "nous-parser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Parser for .nous source files: extends ruff_python_parser with the Nous additions (agent, semantic type, semantic if, parallel for, exhaustive match, Answer[T] unwrap)."
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }

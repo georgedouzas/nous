@@ -1,0 +1,15 @@
+{
+  "name": "nous-pyright-plugin",
+  "version": "0.1.0",
+  "description": "Pyright/pylance plugin for Nous: ingests the compiler-emitted .pyi set and surfaces Nous-specific hover (type, declared cost, declared permissions) and linter diagnostics per openspec/changes/implement-tooling-overlays.",
+  "author": "Georgios Douzas <georgios.douzas@gmail.com>",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

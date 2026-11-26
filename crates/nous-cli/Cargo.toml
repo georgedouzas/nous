@@ -1,0 +1,21 @@
+[package]
+name = "nous-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "The `nous` CLI binary: build/run/replay/test/lint/install per openspec/changes/implement-toolchain-cli/specs/toolchain/spec.md. Distributed via the PyPI wheel that bundles it."
+
+[[bin]]
+name = "nous"
+path = "src/main.rs"
+
+[dependencies]
+nous-parser = { path = "../nous-parser" }
+nous-compiler = { path = "../nous-compiler" }
+nous-artifact = { path = "../nous-artifact" }
+nous-lint = { path = "../nous-lint" }
+anyhow = { workspace = true }
+clap = { workspace = true }

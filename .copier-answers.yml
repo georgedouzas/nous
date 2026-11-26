@@ -1,0 +1,22 @@
+_commit: 2.3.0
+_src_path: gh:georgedouzas/copier-modern-python
+author_email: georgios.douzas@gmail.com
+author_fullname: Georgios Douzas
+author_username: georgedouzas
+copyright_date: '2026'
+copyright_holder: Georgios Douzas
+copyright_holder_email: georgios.douzas@gmail.com
+copyright_license: MIT License
+git_provider: GitHub
+include_dockerfile: false
+package_manager: uv
+project_description: A deterministic superset of Python for building agents with record-and-replay
+    determinism
+project_layout: library
+publish_pypi: true
+python_package_distribution_name: nous
+python_package_import_name: nous
+python_versions: '>=3.11, <3.16'
+repository_name: nous
+repository_namespace: georgedouzas
+spec_tool: openspec

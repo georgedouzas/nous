@@ -1,0 +1,15 @@
+{
+  "name": "tree-sitter-nous",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Nous source files. Covers Python 3.11 + the Nous additions: agent, semantic type, semantic if/while/for, parallel for, exhaustive match on tagged semantic types, with wrapping(...) import suffix.",
+  "author": "Georgios Douzas <georgios.douzas@gmail.com>",
+  "license": "MIT",
+  "main": "bindings/node",
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.22.0"
+  }
+}

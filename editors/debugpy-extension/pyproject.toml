@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nous-debugpy-extension"
+version = "0.1.0"
+description = "debugpy adapter extension for Nous: step-over at semantic call sites, exposes verdict/provenance/confidence/cost on the stopped frame, loads a run log by call-id. Scope per openspec/changes/implement-tooling-overlays."
+authors = [{name = "Georgios Douzas", email = "georgios.douzas@gmail.com"}]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11, <3.16"
+dependencies = [
+    "debugpy>=1.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nous_debugpy_extension"]

@@ -1,0 +1,15 @@
+[package]
+name = "nous-artifact"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Read and write the .nxc compiled-artifact format (fixed header + ZIP payload + call-id map) per openspec/changes/implement-toolchain-cli/specs/toolchain/spec.md."
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
